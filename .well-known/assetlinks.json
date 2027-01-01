@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.malsseum.app",
+      "sha256_cert_fingerprints": [
+        "C9:EB:05:A4:18:29:DA:01:F3:D4:B9:C3:E4:42:74:CC:82:D7:F9:89:E9:67:AB:51:D7:8C:48:2E:EF:1D:B8:70"
+      ]
+    }
+  }
+]
